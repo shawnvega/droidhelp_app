@@ -1,8 +1,11 @@
 package com.bighelp.droidhelp.pairing
 
-import kotlinx.coroutines.CoroutineScope
-
 /**
+ * Pairing administration interface.
+ *
+ * Mirrors the iOS `HermesPairingManaging` protocol from
+ * `DirectHermesPairingClient.swift`.
+ *
  * Pairing administration is separate from bighelp notification registration.
  * Approval accepts only the exact server-side request ID returned by the pairing list;
  * it never accepts, displays, or stores a DM pairing code.
