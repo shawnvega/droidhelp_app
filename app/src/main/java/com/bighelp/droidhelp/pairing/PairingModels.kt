@@ -56,7 +56,10 @@ data class InspectedPairing(
 const val REQUEST_ID_LENGTH = 16
 
 /**
- * A pending pairing request returned by the server.
+ * A pending pairing request returned by the pairing list endpoint.
+ *
+ * Mirrors the iOS `HermesPairingPendingRequest` struct from
+ * `DirectHermesPairingClient.swift`.
  *
  * @param platform The platform identifier (e.g., "android", "ios").
  * @param requestID The server-side request ID (16 hex chars). Empty for legacy entries.
@@ -88,7 +91,10 @@ data class HermesPairingPendingRequest(
 }
 
 /**
- * An approved pairing user returned by the server.
+ * An approved pairing user returned by the pairing list endpoint.
+ *
+ * Mirrors the iOS `HermesPairingApprovedUser` struct from
+ * `DirectHermesPairingClient.swift`.
  *
  * @param platform The platform identifier.
  * @param userID The user identifier on the platform.
@@ -104,7 +110,10 @@ data class HermesPairingApprovedUser(
 )
 
 /**
- * The pairing catalog for a profile, containing pending requests and approved users.
+ * The full pairing catalog for a profile: pending requests and approved users.
+ *
+ * Mirrors the iOS `HermesPairingCatalog` struct from
+ * `DirectHermesPairingClient.swift`.
  *
  * @param profileID The profile identifier this catalog belongs to.
  * @param pending List of pending pairing requests.
